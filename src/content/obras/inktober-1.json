@@ -2,11 +2,11 @@
   "slug": "inktober-1",
   "title": "Inktober · 01",
   "image": "images/artworks/inktober-2026/inktober-1.webp",
-  "alt": "Ilustración 1 de Inktober 2026.",
+  "alt": "Un médico con máscara de pico y sombrero sostiene una manzana roja hacia el espectador.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "Cuando la peste acabó con las cosechas, el médico encontró una manzana que seguía fresca. La ofreció como cura, aunque nunca explicó por qué nadie que la probaba volvía a enfermar… ni a despertar.",
   "published": true,
   "order": 1,
   "sourceFile": "1.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 1,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Cuando la peste acabó con las cosechas, el médico encontró una manzana que seguía fresca. La ofreció como cura, aunque nunca explicó por qué nadie que la probaba volvía a enfermar… ni a despertar."
+  "longDescription": "Cuando la peste acabó con las cosechas, el médico encontró una manzana que seguía fresca. La ofreció como cura, aunque nunca explicó por qué nadie que la probaba volvía a enfermar… ni a despertar.",
+  "shortDescription": "Cuando la peste acabó con las cosechas, el médico encontró una manzana que seguía fresca. La ofreció como cura, aunque nunca explicó por qué nadie que la probaba volvía a enfermar… ni a despertar.",
+  "publicationDate": "2026-11-12"
 }

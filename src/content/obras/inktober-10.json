@@ -2,11 +2,11 @@
   "slug": "inktober-10",
   "title": "Inktober · 10",
   "image": "images/artworks/inktober-2026/inktober-10.webp",
-  "alt": "Ilustración 10 de Inktober 2026.",
+  "alt": "Un pozo circular de piedra contiene un cielo estrellado con una luz roja en el centro.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "Quien se asomaba al pozo podía ver el lugar que más deseaba encontrar. Una noche, en medio de las estrellas apareció una luz roja: algo al otro lado también había aprendido a mirar.",
   "published": true,
   "order": 10,
   "sourceFile": "10.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 10,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Quien se asomaba al pozo podía ver el lugar que más deseaba encontrar. Una noche, en medio de las estrellas apareció una luz roja: algo al otro lado también había aprendido a mirar."
+  "longDescription": "Quien se asomaba al pozo podía ver el lugar que más deseaba encontrar. Una noche, en medio de las estrellas apareció una luz roja: algo al otro lado también había aprendido a mirar.",
+  "shortDescription": "Quien se asomaba al pozo podía ver el lugar que más deseaba encontrar. Una noche, en medio de las estrellas apareció una luz roja: algo al otro lado también había aprendido a mirar.",
+  "publicationDate": "2026-11-12"
 }

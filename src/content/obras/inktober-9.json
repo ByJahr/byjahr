@@ -2,11 +2,11 @@
   "slug": "inktober-9",
   "title": "Inktober · 09",
   "image": "images/artworks/inktober-2026/inktober-9.webp",
-  "alt": "Ilustración 9 de Inktober 2026.",
+  "alt": "Un cráneo de carnero de grandes cuernos curvos cuelga bajo un cristal rojo sostenido por cadenas.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El cráneo del carnero elegía una víctima cada luna nueva. Esa noche, el cristal rojo se encendió antes de que llegara el sacerdote y señaló hacia su propia habitación.",
   "published": true,
   "order": 9,
   "sourceFile": "9.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 9,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El cráneo del carnero elegía una víctima cada luna nueva. Esa noche, el cristal rojo se encendió antes de que llegara el sacerdote y señaló hacia su propia habitación."
+  "longDescription": "El cráneo del carnero elegía una víctima cada luna nueva. Esa noche, el cristal rojo se encendió antes de que llegara el sacerdote y señaló hacia su propia habitación.",
+  "shortDescription": "El cráneo del carnero elegía una víctima cada luna nueva. Esa noche, el cristal rojo se encendió antes de que llegara el sacerdote y señaló hacia su propia habitación.",
+  "publicationDate": "2026-11-12"
 }

@@ -2,11 +2,11 @@
   "slug": "inktober-2",
   "title": "Inktober · 02",
   "image": "images/artworks/inktober-2026/inktober-2.webp",
-  "alt": "Ilustración 2 de Inktober 2026.",
+  "alt": "Un cráneo coronado descansa sobre un pedestal de piedra; una gema roja ocupa el centro de la corona.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El rey ordenó que su corona fuera enterrada con él para que nadie heredara su poder. Siglos después, la gema roja volvió a encenderse y el cráneo comenzó a esperar a su próximo dueño.",
   "published": true,
   "order": 2,
   "sourceFile": "2.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 2,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El rey ordenó que su corona fuera enterrada con él para que nadie heredara su poder. Siglos después, la gema roja volvió a encenderse y el cráneo comenzó a esperar a su próximo dueño."
+  "longDescription": "El rey ordenó que su corona fuera enterrada con él para que nadie heredara su poder. Siglos después, la gema roja volvió a encenderse y el cráneo comenzó a esperar a su próximo dueño.",
+  "shortDescription": "El rey ordenó que su corona fuera enterrada con él para que nadie heredara su poder. Siglos después, la gema roja volvió a encenderse y el cráneo comenzó a esperar a su próximo dueño.",
+  "publicationDate": "2026-11-12"
 }

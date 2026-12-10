@@ -2,13 +2,15 @@
   "slug": "fa-alien-practica",
   "title": "Alien · Práctica de dibujo",
   "collection": "fanart",
-  "category": "fanart",
+  "category": "Estudio",
   "image": "images/artworks/nuevas/fa-alien-practica.webp",
   "description": "Práctica de dibujo de Alien, con achurado y acentos rojos.",
-  "detailText": "Práctica de dibujo de Alien, con achurado y acentos rojos.",
   "alt": "Ilustración de un xenomorfo de Alien con achurado negro y rojo.",
   "year": 2026,
   "published": true,
   "order": 102,
-  "technique": "Ilustración digital"
+  "technique": "Ilustración digital",
+  "longDescription": "Práctica de dibujo de Alien, con achurado y acentos rojos.",
+  "shortDescription": "Práctica de dibujo de Alien, con achurado y acentos rojos.",
+  "publicationDate": "2026-12-10"
 }

@@ -2,11 +2,11 @@
   "slug": "inktober-12",
   "title": "Inktober · 12",
   "image": "images/artworks/inktober-2026/inktober-12.webp",
-  "alt": "Ilustración 12 de Inktober 2026.",
+  "alt": "Una figura con los brazos levantados hace girar cartas en el aire, entre ellas una carta roja.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El hechicero dejó que las cartas eligieran su próximo destino. Quemó la carta roja tres veces, pero en cada lanzamiento regresó a la parte superior del mazo.",
   "published": true,
   "order": 12,
   "sourceFile": "12.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 12,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El hechicero dejó que las cartas eligieran su próximo destino. Quemó la carta roja tres veces, pero en cada lanzamiento regresó a la parte superior del mazo."
+  "longDescription": "El hechicero dejó que las cartas eligieran su próximo destino. Quemó la carta roja tres veces, pero en cada lanzamiento regresó a la parte superior del mazo.",
+  "shortDescription": "El hechicero dejó que las cartas eligieran su próximo destino. Quemó la carta roja tres veces, pero en cada lanzamiento regresó a la parte superior del mazo.",
+  "publicationDate": "2026-11-12"
 }

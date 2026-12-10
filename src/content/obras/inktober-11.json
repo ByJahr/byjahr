@@ -2,11 +2,11 @@
   "slug": "inktober-11",
   "title": "Inktober · 11",
   "image": "images/artworks/inktober-2026/inktober-11.webp",
-  "alt": "Ilustración 11 de Inktober 2026.",
+  "alt": "Un guerrero extiende el brazo desde un puente derrumbado hacia otra mano; una tela roja cuelga sobre el vacío.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "Habían combatido en bandos opuestos hasta que el puente se vino abajo. Suspendidos sobre el abismo, uno extendió la mano y el otro decidió confiar antes de que la bufanda roja terminara de rasgarse.",
   "published": true,
   "order": 11,
   "sourceFile": "11.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 11,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Habían combatido en bandos opuestos hasta que el puente se vino abajo. Suspendidos sobre el abismo, uno extendió la mano y el otro decidió confiar antes de que la bufanda roja terminara de rasgarse."
+  "longDescription": "Habían combatido en bandos opuestos hasta que el puente se vino abajo. Suspendidos sobre el abismo, uno extendió la mano y el otro decidió confiar antes de que la bufanda roja terminara de rasgarse.",
+  "shortDescription": "Habían combatido en bandos opuestos hasta que el puente se vino abajo. Suspendidos sobre el abismo, uno extendió la mano y el otro decidió confiar antes de que la bufanda roja terminara de rasgarse.",
+  "publicationDate": "2026-11-12"
 }

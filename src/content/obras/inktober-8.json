@@ -2,11 +2,11 @@
   "slug": "inktober-8",
   "title": "Inktober · 08",
   "image": "images/artworks/inktober-2026/inktober-8.webp",
-  "alt": "Ilustración 8 de Inktober 2026.",
+  "alt": "Un incensario suspendido de cadenas despide humo en el que se distinguen rostros.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El incensario fue creado para purificar la catedral, pero terminó atrapando todo aquello que expulsaba. Ahora el humo forma rostros y cada uno suplica que alguien apague las brasas.",
   "published": true,
   "order": 8,
   "sourceFile": "8.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 8,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El incensario fue creado para purificar la catedral, pero terminó atrapando todo aquello que expulsaba. Ahora el humo forma rostros y cada uno suplica que alguien apague las brasas."
+  "longDescription": "El incensario fue creado para purificar la catedral, pero terminó atrapando todo aquello que expulsaba. Ahora el humo forma rostros y cada uno suplica que alguien apague las brasas.",
+  "shortDescription": "El incensario fue creado para purificar la catedral, pero terminó atrapando todo aquello que expulsaba. Ahora el humo forma rostros y cada uno suplica que alguien apague las brasas.",
+  "publicationDate": "2026-11-12"
 }

@@ -2,10 +2,9 @@
   "slug": "comic-fuiste-un-heroe",
   "title": "Fuiste un héroe",
   "collection": "caoz-con-todo",
-  "category": "fanart",
+  "category": "Cómic",
   "image": "images/artworks/nuevas/comic-fuiste-un-heroe.webp",
   "description": "Una escena en cuatro viñetas. «¿Fui un buen mortal?» «No, hijo. Fuiste un héroe.»",
-  "detailText": "Una escena en cuatro viñetas. «¿Fui un buen mortal?» «No, hijo. Fuiste un héroe.»",
   "alt": "Cómic de cuatro viñetas en el que un joven conversa con su padre y le pide volver a su armadura.",
   "year": 2026,
   "published": true,
@@ -16,5 +15,8 @@
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Una escena en cuatro viñetas. «¿Fui un buen mortal?» «No, hijo. Fuiste un héroe.»",
+  "shortDescription": "Una escena en cuatro viñetas. «¿Fui un buen mortal?» «No, hijo. Fuiste un héroe.»",
+  "publicationDate": "2026-12-10"
 }

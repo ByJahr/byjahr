@@ -2,21 +2,24 @@
   "slug": "gero",
   "title": "Gero",
   "image": "images/artworks/caoz-con-todo/gero.webp",
-  "alt": "Ilustración de Gero, de Caoz con Todo.",
+  "alt": "Gero inclinado sobre miniaturas, con una mano sobre el tablero y un libro de símbolo rojo en la otra.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Ilustración de Caoz con Todo.",
+  "description": "Gero se inclina sobre un tablero de miniaturas, con una mano extendida hacia las figuras. La capa y el libro de símbolo rojo enmarcan el gesto concentrado del personaje.",
   "published": true,
   "order": 0,
   "sourceFile": "Gero.jpg",
   "sourceDigest": "e8a4d9cf6132601f7707bd14a1a899add77ebeac440b89ce61cf6641c0d46641",
   "character": "Gero",
-  "detailText": "Fan art dedicado a Gero, Dungeon Master de la serie de D&D *Caoz con Todo*.",
   "technique": "Ilustración digital",
   "enlaces": [
     {
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Gero se inclina sobre un tablero de miniaturas, con una mano extendida hacia las figuras. La capa y el libro de símbolo rojo enmarcan el gesto concentrado del personaje.",
+  "shortDescription": "Gero se inclina sobre un tablero de miniaturas, con una mano extendida hacia las figuras. La capa y el libro de símbolo rojo enmarcan el gesto concentrado del personaje.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }

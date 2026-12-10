@@ -2,11 +2,11 @@
   "slug": "inktober-16",
   "title": "Inktober · 16",
   "image": "images/artworks/inktober-2026/inktober-16.webp",
-  "alt": "Ilustración 16 de Inktober 2026.",
+  "alt": "Una figura esquelética de extremidades muy largas toca un violín apoyado bajo el mentón.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El violinista prometió tocar hasta que los muertos abandonaran el salón. Ellos nunca quisieron marcharse y, con cada nueva canción, su cuerpo tuvo que alargarse para poder seguirlos.",
   "published": true,
   "order": 16,
   "sourceFile": "16.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 16,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El violinista prometió tocar hasta que los muertos abandonaran el salón. Ellos nunca quisieron marcharse y, con cada nueva canción, su cuerpo tuvo que alargarse para poder seguirlos."
+  "longDescription": "El violinista prometió tocar hasta que los muertos abandonaran el salón. Ellos nunca quisieron marcharse y, con cada nueva canción, su cuerpo tuvo que alargarse para poder seguirlos.",
+  "shortDescription": "El violinista prometió tocar hasta que los muertos abandonaran el salón. Ellos nunca quisieron marcharse y, con cada nueva canción, su cuerpo tuvo que alargarse para poder seguirlos.",
+  "publicationDate": "2026-11-12"
 }

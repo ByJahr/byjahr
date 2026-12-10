@@ -2,11 +2,11 @@
   "slug": "inktober-20",
   "title": "Inktober · 20",
   "image": "images/artworks/inktober-2026/inktober-20.webp",
-  "alt": "Ilustración 20 de Inktober 2026.",
+  "alt": "Un gato duerme sobre el cojín rojo de un gran trono de madera mientras una figura permanece a su lado.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El rey regresó de la guerra y encontró un gato dormido sobre su trono. Como el reino había disfrutado de su primer mes de paz durante su ausencia, nadie se atrevió a mover al nuevo gobernante.",
   "published": true,
   "order": 20,
   "sourceFile": "20.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 20,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El rey regresó de la guerra y encontró un gato dormido sobre su trono. Como el reino había disfrutado de su primer mes de paz durante su ausencia, nadie se atrevió a mover al nuevo gobernante."
+  "longDescription": "El rey regresó de la guerra y encontró un gato dormido sobre su trono. Como el reino había disfrutado de su primer mes de paz durante su ausencia, nadie se atrevió a mover al nuevo gobernante.",
+  "shortDescription": "El rey regresó de la guerra y encontró un gato dormido sobre su trono. Como el reino había disfrutado de su primer mes de paz durante su ausencia, nadie se atrevió a mover al nuevo gobernante.",
+  "publicationDate": "2026-11-12"
 }

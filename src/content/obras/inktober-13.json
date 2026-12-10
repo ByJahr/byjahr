@@ -2,11 +2,11 @@
   "slug": "inktober-13",
   "title": "Inktober · 13",
   "image": "images/artworks/inktober-2026/inktober-13.webp",
-  "alt": "Ilustración 13 de Inktober 2026.",
+  "alt": "Una torre de piedra flota entre fragmentos desprendidos y termina en una aguja roja.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El reino se creía indestructible: tenía murallas, ejércitos y una torre que podía verse desde cualquier frontera. Nadie sabía que toda su grandeza dependía de un único hilo rojo, cada día más cerca de romperse.",
   "published": true,
   "order": 13,
   "sourceFile": "13.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 13,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El reino se creía indestructible: tenía murallas, ejércitos y una torre que podía verse desde cualquier frontera. Nadie sabía que toda su grandeza dependía de un único hilo rojo, cada día más cerca de romperse."
+  "longDescription": "El reino se creía indestructible: tenía murallas, ejércitos y una torre que podía verse desde cualquier frontera. Nadie sabía que toda su grandeza dependía de un único hilo rojo, cada día más cerca de romperse.",
+  "shortDescription": "El reino se creía indestructible: tenía murallas, ejércitos y una torre que podía verse desde cualquier frontera. Nadie sabía que toda su grandeza dependía de un único hilo rojo, cada día más cerca de romperse.",
+  "publicationDate": "2026-11-12"
 }

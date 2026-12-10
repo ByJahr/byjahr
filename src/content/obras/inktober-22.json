@@ -2,11 +2,11 @@
   "slug": "inktober-22",
   "title": "Inktober · 22",
   "image": "images/artworks/inktober-2026/inktober-22.webp",
-  "alt": "Ilustración 22 de Inktober 2026.",
+  "alt": "Una enorme criatura marina con un apéndice luminoso rojo emerge entre la niebla sobre un pequeño velero.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El capitán siguió la luz roja creyendo que pertenecía a un faro oculto entre la niebla. Solo cuando el mar pareció inhalar comprendió que la señal estaba unida a la criatura que nadaba bajo ellos.",
   "published": true,
   "order": 22,
   "sourceFile": "22.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 22,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El capitán siguió la luz roja creyendo que pertenecía a un faro oculto entre la niebla. Solo cuando el mar pareció inhalar comprendió que la señal estaba unida a la criatura que nadaba bajo ellos."
+  "longDescription": "El capitán siguió la luz roja creyendo que pertenecía a un faro oculto entre la niebla. Solo cuando el mar pareció inhalar comprendió que la señal estaba unida a la criatura que nadaba bajo ellos.",
+  "shortDescription": "El capitán siguió la luz roja creyendo que pertenecía a un faro oculto entre la niebla. Solo cuando el mar pareció inhalar comprendió que la señal estaba unida a la criatura que nadaba bajo ellos.",
+  "publicationDate": "2026-11-12"
 }

@@ -2,10 +2,9 @@
   "slug": "adreida-y-el-grifo",
   "title": "Adreida y el grifo · La caída",
   "collection": "caoz-con-todo",
-  "category": "fanart",
+  "category": "Escena",
   "image": "images/artworks/nuevas/adreida-y-el-grifo.webp",
   "description": "Adreida cae mientras un grifo desciende hacia ella. Las dos imágenes forman una misma escena, inspirada en la caída de Gwen desde la torre en Spider-Man.",
-  "detailText": "Adreida cae mientras un grifo desciende hacia ella. Las dos imágenes forman una misma escena, inspirada en la caída de Gwen desde la torre en Spider-Man.",
   "alt": "Composición en dos viñetas de un grifo descendiendo y Adreida cayendo.",
   "year": 2026,
   "published": true,
@@ -28,5 +27,8 @@
       "alt": "Un grifo desciende con las garras extendidas.",
       "titulo": "Grifo · El descenso"
     }
-  ]
+  ],
+  "longDescription": "Adreida cae mientras un grifo desciende hacia ella. Las dos imágenes forman una misma escena, inspirada en la caída de Gwen desde la torre en Spider-Man.",
+  "shortDescription": "Adreida cae mientras un grifo desciende hacia ella. Las dos imágenes forman una misma escena, inspirada en la caída de Gwen desde la torre en Spider-Man.",
+  "publicationDate": "2026-12-10"
 }

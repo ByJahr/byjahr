@@ -2,11 +2,11 @@
   "slug": "inktober-23",
   "title": "Inktober · 23",
   "image": "images/artworks/inktober-2026/inktober-23.webp",
-  "alt": "Ilustración 23 de Inktober 2026.",
+  "alt": "Una figura encapuchada sentada frente a un espejo se arregla el cuello de la ropa; un hacha descansa a su lado.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El verdugo se arreglaba con absoluta elegancia antes de cada sentencia. Aquella mañana terminó de ajustar su moño rojo, abrió la lista de condenados y encontró su propio nombre.",
   "published": true,
   "order": 23,
   "sourceFile": "23.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 23,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El verdugo se arreglaba con absoluta elegancia antes de cada sentencia. Aquella mañana terminó de ajustar su moño rojo, abrió la lista de condenados y encontró su propio nombre."
+  "longDescription": "El verdugo se arreglaba con absoluta elegancia antes de cada sentencia. Aquella mañana terminó de ajustar su moño rojo, abrió la lista de condenados y encontró su propio nombre.",
+  "shortDescription": "El verdugo se arreglaba con absoluta elegancia antes de cada sentencia. Aquella mañana terminó de ajustar su moño rojo, abrió la lista de condenados y encontró su propio nombre.",
+  "publicationDate": "2026-11-12"
 }

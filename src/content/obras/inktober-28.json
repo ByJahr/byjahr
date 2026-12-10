@@ -2,11 +2,11 @@
   "slug": "inktober-28",
   "title": "Inktober · 28",
   "image": "images/artworks/inktober-2026/inktober-28.webp",
-  "alt": "Ilustración 28 de Inktober 2026.",
+  "alt": "Un guerrero de capa sube las gradas de una arena sosteniendo un martillo; una rosa roja yace en un escalón.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El campeón ganó armaduras, oro y el aplauso de toda la arena. Ignoró cada premio y recogió una pequeña rosa roja lanzada desde las gradas, la única recompensa que no había tenido que arrebatarle a nadie.",
   "published": true,
   "order": 28,
   "sourceFile": "28.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 28,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El campeón ganó armaduras, oro y el aplauso de toda la arena. Ignoró cada premio y recogió una pequeña rosa roja lanzada desde las gradas, la única recompensa que no había tenido que arrebatarle a nadie."
+  "longDescription": "El campeón ganó armaduras, oro y el aplauso de toda la arena. Ignoró cada premio y recogió una pequeña rosa roja lanzada desde las gradas, la única recompensa que no había tenido que arrebatarle a nadie.",
+  "shortDescription": "El campeón ganó armaduras, oro y el aplauso de toda la arena. Ignoró cada premio y recogió una pequeña rosa roja lanzada desde las gradas, la única recompensa que no había tenido que arrebatarle a nadie.",
+  "publicationDate": "2026-11-12"
 }

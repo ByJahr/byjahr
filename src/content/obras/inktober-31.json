@@ -2,11 +2,11 @@
   "slug": "inktober-31",
   "title": "Inktober · 31",
   "image": "images/artworks/inktober-2026/inktober-31.webp",
-  "alt": "Ilustración 31 de Inktober 2026.",
+  "alt": "La punta de una pluma se dobla contra el papel y deja tinta roja entre fragmentos de plumillas rotas.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Una pluma cede bajo la presión mientras la tinta roja convierte el último trazo de Inktober en una herida.",
+  "description": "Intentando terminar el último trazo, el artista presionó hasta partir la punta de la pluma. La tinta roja completó la línea por sí sola y la figura dibujada abrió los ojos.",
   "published": true,
   "order": 31,
   "sourceFile": "31.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 31,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Intentando terminar el último trazo, el artista presionó hasta partir la punta de la pluma. La tinta roja completó la línea por sí sola y la figura dibujada abrió los ojos."
+  "longDescription": "Intentando terminar el último trazo, el artista presionó hasta partir la punta de la pluma. La tinta roja completó la línea por sí sola y la figura dibujada abrió los ojos.",
+  "shortDescription": "Intentando terminar el último trazo, el artista presionó hasta partir la punta de la pluma. La tinta roja completó la línea por sí sola y la figura dibujada abrió los ojos.",
+  "publicationDate": "2026-11-12"
 }

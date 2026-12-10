@@ -2,11 +2,11 @@
   "slug": "inktober-4",
   "title": "Inktober · 04",
   "image": "images/artworks/inktober-2026/inktober-4.webp",
-  "alt": "Ilustración 4 de Inktober 2026.",
+  "alt": "Un cactus con una flor roja crece dentro de una armadura rota entre rocas.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El guerrero murió defendiendo el último paso del desierto y nadie regresó por su armadura. Años después, un cactus nació dentro de ella y florece en rojo cada aniversario de la batalla.",
   "published": true,
   "order": 4,
   "sourceFile": "4.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 4,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El guerrero murió defendiendo el último paso del desierto y nadie regresó por su armadura. Años después, un cactus nació dentro de ella y florece en rojo cada aniversario de la batalla."
+  "longDescription": "El guerrero murió defendiendo el último paso del desierto y nadie regresó por su armadura. Años después, un cactus nació dentro de ella y florece en rojo cada aniversario de la batalla.",
+  "shortDescription": "El guerrero murió defendiendo el último paso del desierto y nadie regresó por su armadura. Años después, un cactus nació dentro de ella y florece en rojo cada aniversario de la batalla.",
+  "publicationDate": "2026-11-12"
 }

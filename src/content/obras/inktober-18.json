@@ -2,11 +2,11 @@
   "slug": "inktober-18",
   "title": "Inktober · 18",
   "image": "images/artworks/inktober-2026/inktober-18.webp",
-  "alt": "Ilustración 18 de Inktober 2026.",
+  "alt": "Una oruga sobre una rama observa un pétalo rojo junto a una rosa.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "La oruga pasó todo el día persiguiendo un pétalo rojo que el viento mantenía fuera de su alcance. No sabía que sería lo último que vería antes de dormir y despertar con una nueva forma de alcanzarlo.",
   "published": true,
   "order": 18,
   "sourceFile": "18.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 18,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "La oruga pasó todo el día persiguiendo un pétalo rojo que el viento mantenía fuera de su alcance. No sabía que sería lo último que vería antes de dormir y despertar con una nueva forma de alcanzarlo."
+  "longDescription": "La oruga pasó todo el día persiguiendo un pétalo rojo que el viento mantenía fuera de su alcance. No sabía que sería lo último que vería antes de dormir y despertar con una nueva forma de alcanzarlo.",
+  "shortDescription": "La oruga pasó todo el día persiguiendo un pétalo rojo que el viento mantenía fuera de su alcance. No sabía que sería lo último que vería antes de dormir y despertar con una nueva forma de alcanzarlo.",
+  "publicationDate": "2026-11-12"
 }

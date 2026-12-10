@@ -2,15 +2,18 @@
   "slug": "fa-cubone",
   "title": "Cubone",
   "image": "images/artworks/fanart/fa-cubone.webp",
-  "alt": "Fanart de Cubone.",
+  "alt": "Cubone con una calavera sobre la cabeza sostiene una cesta con un dulce rojo ante una puerta abierta.",
   "collection": "fanart",
   "category": "fanart",
-  "description": "Fanart no oficial.",
+  "description": "Cubone practicó durante toda la tarde cómo pedir dulces con valentía. Cuando la puerta se abrió, no consiguió decir nada y solo levantó la cesta; la primera golosina roja de la noche le pareció un verdadero tesoro.",
   "character": "Cubone",
   "published": true,
   "order": 0,
   "sourceFile": "FA_Cubone.jpg",
   "sourceDigest": "ae450a0cfb4345063d2d7585f168eb935d75a9d8ed5d606e9f2d7cd0b6726095",
-  "detailText": "Cubone practicó durante toda la tarde cómo pedir dulces con valentía. Cuando la puerta se abrió, no consiguió decir nada y solo levantó la cesta; la primera golosina roja de la noche le pareció un verdadero tesoro.",
-  "technique": "Ilustración digital"
+  "technique": "Ilustración digital",
+  "longDescription": "Cubone practicó durante toda la tarde cómo pedir dulces con valentía. Cuando la puerta se abrió, no consiguió decir nada y solo levantó la cesta; la primera golosina roja de la noche le pareció un verdadero tesoro.",
+  "shortDescription": "Cubone practicó durante toda la tarde cómo pedir dulces con valentía. Cuando la puerta se abrió, no consiguió decir nada y solo levantó la cesta; la primera golosina roja de la noche le pareció un verdadero tesoro.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }

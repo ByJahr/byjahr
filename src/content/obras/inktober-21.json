@@ -2,11 +2,11 @@
   "slug": "inktober-21",
   "title": "Inktober · 21",
   "image": "images/artworks/inktober-2026/inktober-21.webp",
-  "alt": "Ilustración 21 de Inktober 2026.",
+  "alt": "Una gran figura de piedra sostiene un puente sobre sus hombros, con una capa roja a la espalda.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El golem había recibido la orden de no abandonar jamás el puente. Cuando la estructura comenzó a caer, decidió convertirse en su último soporte y resistió hasta que la última persona estuvo a salvo.",
   "published": true,
   "order": 21,
   "sourceFile": "21.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 21,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El golem había recibido la orden de no abandonar jamás el puente. Cuando la estructura comenzó a caer, decidió convertirse en su último soporte y resistió hasta que la última persona estuvo a salvo."
+  "longDescription": "El golem había recibido la orden de no abandonar jamás el puente. Cuando la estructura comenzó a caer, decidió convertirse en su último soporte y resistió hasta que la última persona estuvo a salvo.",
+  "shortDescription": "El golem había recibido la orden de no abandonar jamás el puente. Cuando la estructura comenzó a caer, decidió convertirse en su último soporte y resistió hasta que la última persona estuvo a salvo.",
+  "publicationDate": "2026-11-12"
 }

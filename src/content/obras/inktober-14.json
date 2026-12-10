@@ -2,11 +2,11 @@
   "slug": "inktober-14",
   "title": "Inktober · 14",
   "image": "images/artworks/inktober-2026/inktober-14.webp",
-  "alt": "Ilustración 14 de Inktober 2026.",
+  "alt": "Una figura con cuernos y vestido de plumas extiende las manos, rodeada de mariposas negras y una roja.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "Las polillas acudían cada noche a la luz de la dama y cubrían su vestido como un manto vivo. Entre todas, solo una era roja: la primera en acercarse y la última que aún recordaba haber sido humana.",
   "published": true,
   "order": 14,
   "sourceFile": "14.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 14,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Las polillas acudían cada noche a la luz de la dama y cubrían su vestido como un manto vivo. Entre todas, solo una era roja: la primera en acercarse y la última que aún recordaba haber sido humana."
+  "longDescription": "Las polillas acudían cada noche a la luz de la dama y cubrían su vestido como un manto vivo. Entre todas, solo una era roja: la primera en acercarse y la última que aún recordaba haber sido humana.",
+  "shortDescription": "Las polillas acudían cada noche a la luz de la dama y cubrían su vestido como un manto vivo. Entre todas, solo una era roja: la primera en acercarse y la última que aún recordaba haber sido humana.",
+  "publicationDate": "2026-11-12"
 }

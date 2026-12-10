@@ -2,11 +2,11 @@
   "slug": "inktober-29",
   "title": "Inktober · 29",
   "image": "images/artworks/inktober-2026/inktober-29.webp",
-  "alt": "Ilustración 29 de Inktober 2026.",
+  "alt": "Un cráneo gigantesco con dos colmillos curvos contiene una entrada con una figura roja en su interior.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "Los exploradores encontraron un templo construido dentro del cráneo de una criatura ancestral. Al llegar hasta la llama roja del altar, escucharon pasos ascendiendo desde un lugar mucho más profundo que la tierra.",
   "published": true,
   "order": 29,
   "sourceFile": "29.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 29,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "Los exploradores encontraron un templo construido dentro del cráneo de una criatura ancestral. Al llegar hasta la llama roja del altar, escucharon pasos ascendiendo desde un lugar mucho más profundo que la tierra."
+  "longDescription": "Los exploradores encontraron un templo construido dentro del cráneo de una criatura ancestral. Al llegar hasta la llama roja del altar, escucharon pasos ascendiendo desde un lugar mucho más profundo que la tierra.",
+  "shortDescription": "Los exploradores encontraron un templo construido dentro del cráneo de una criatura ancestral. Al llegar hasta la llama roja del altar, escucharon pasos ascendiendo desde un lugar mucho más profundo que la tierra.",
+  "publicationDate": "2026-11-12"
 }

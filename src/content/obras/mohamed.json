@@ -2,21 +2,24 @@
   "slug": "mohamed",
   "title": "Mohamed",
   "image": "images/artworks/caoz-con-todo/mohamed.webp",
-  "alt": "Ilustración de Mohamed, de Caoz con Todo.",
+  "alt": "Mohamed de cuerpo entero con túnica, sombrero puntiagudo, barba larga y un pequeño elemento rojo en la mano levantada.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Ilustración de Caoz con Todo.",
+  "description": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
   "published": true,
   "order": 0,
   "sourceFile": "Mohamed.png",
   "sourceDigest": "4052a4e662e83606c151b0cac5b6757cf1eb0f011a5d1d5b94b1da5cff81e143",
   "character": "Mohamed",
-  "detailText": "Fan art dedicado a Mohamed, personaje de la serie de D&D *Caoz con Todo*.",
   "technique": "Ilustración digital",
   "enlaces": [
     {
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
+  "shortDescription": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }

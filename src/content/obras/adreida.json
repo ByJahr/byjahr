@@ -2,21 +2,24 @@
   "slug": "adreida",
   "title": "Adreida",
   "image": "images/artworks/caoz-con-todo/adreida.webp",
-  "alt": "Ilustración de Adreida, de Caoz con Todo.",
+  "alt": "Adreida de cuerpo entero con armadura, una mano en la cintura y un hacha de detalle rojo apoyada en el hombro.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Ilustración de Caoz con Todo.",
+  "description": "Adreida apoya un hacha sobre el hombro y mantiene la otra mano en la cintura. La armadura, la postura firme y el detalle rojo del arma definen su presencia.",
   "published": true,
   "order": 0,
   "sourceFile": "Adreida.jpg",
   "sourceDigest": "834c168936ee11f7762934ed19b509f86c00e398625a3b3b339ee289b6f61749",
   "character": "Adreida",
-  "detailText": "Fan art dedicado a Adreida, personaje de la serie de D&D *Caoz con Todo*.",
   "technique": "Ilustración digital",
   "enlaces": [
     {
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Adreida apoya un hacha sobre el hombro y mantiene la otra mano en la cintura. La armadura, la postura firme y el detalle rojo del arma definen su presencia.",
+  "shortDescription": "Adreida apoya un hacha sobre el hombro y mantiene la otra mano en la cintura. La armadura, la postura firme y el detalle rojo del arma definen su presencia.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }

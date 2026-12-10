@@ -58,6 +58,11 @@ def normalize_entry(group, path, data):
         related = data.pop('externalLink','')
         if related:
             data['enlaces'] = [{'titulo':'Enlace relacionado','url':related}]
+    if group == 'obras':
+        long_description = data.get('longDescription') or data.get('detailText') or data.get('descripcion', '')
+        data['longDescription'] = long_description
+        data['shortDescription'] = data.get('shortDescription') or long_description
+        data['descripcion'] = long_description
     if isinstance(data.get('imagen'),str):
         data['imagen'] = data['imagen'].removeprefix('/byjahr/').removeprefix('/')
     return data
@@ -202,11 +207,13 @@ def validate():
                     date.fromisoformat(d['fecha'])
                 if bool(d.get('ancho')) != bool(d.get('alto')): fail('indica ancho y alto juntos')
                 if group == 'obras':
+                    if d.get('publicationDate'):
+                        date.fromisoformat(d['publicationDate'])
                     if d.get('estado_publicacion','publicada') not in ('publicada','borrador'): fail('estado de publicación inválido')
                     if not d.get('sourceFile') and not d.get('fecha') and not re.fullmatch(r'[1-9][0-9]{3}',d.get('ano','')): fail('indica fecha o año de cuatro dígitos')
                     if d.get('ano') and (not re.fullmatch(r'[1-9][0-9]{3}',d['ano']) or (d.get('fecha') and d['fecha'][:4] != d['ano'])): fail('año inválido o distinto de la fecha')
                     if d.get('coleccion') not in groups['colecciones']: fail('colección inexistente')
-                    if d.get('categoria') not in cfg['categorias'] + list(cfg['categorias_cms'].values()) + ['Ilustración','Escena','Estudio']: fail('categoría inválida')
+                    if d.get('categoria') not in cfg['categorias'] + list(cfg['categorias_cms'].values()) + ['Ilustración','Escena','Estudio','Cómic']: fail('categoría inválida')
                 if group == 'criaturas' and d.get('estado') and d['estado'] not in statuses:
                     fail('estado inválido: ' + ', '.join(statuses))
             except (ValueError, TypeError, AttributeError, UnicodeError, OSError) as exc:
@@ -294,9 +301,8 @@ def card(d, fields=(), beast=False, *, detail_text=False):
     metadata = [COLS.get(d.get('coleccion'),{}).get('titulo',''),attr(d,'ano'),d.get('categoria','')]
     if beast: metadata = [attr(d,k) for k in ('tipo','tamano','entorno','amenaza','estado')]
     prompt = f'<p class="card-prompt">{e(d["prompt"])}</p>' if d.get('prompt') else ''
-    description = e(d.get("descripcion", ""))
-    if detail_text and d.get("detailText"):
-        description = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', e(d["detailText"]))
+    description = re.sub(r'\*([^*]+)\*', r'<em>\1</em>',
+                         e(d.get('shortDescription') or d.get('descripcion', '')))
     return f'<article class="card" data-entry {attrs}>{img(d)}<p class="eyebrow">{e(" · ".join(filter(None,metadata)))}</p><h3>{link(entrypath(d,beast),label(d))}</h3>{prompt}<p>{description}</p></article>'
 
 def gallery(items, fields=(), beast=False, empty_content='', *, detail_text=False):
@@ -328,7 +334,15 @@ def section(title, content, more='', kicker=''):
     return f'<section class="section"><p class="eyebrow">{e(kicker)}</p><div class="section-head"><h2>{e(title)}</h2>{more}</div>{content}</section>'
 
 def index(cols):
-    return ''.join(f'<a class="collection" href="{url(collection_path(d))}"><span class="eyebrow">{i:02}</span><h3>{e(label(d))}</h3><p>{e(d["descripcion"])}</p><span class="arrow" aria-hidden="true">{arrow()}</span></a>' for i,d in enumerate(cols,1))
+    counts = {}
+    for group, items in groups.items():
+        if group not in ('obras', 'criaturas'):
+            continue
+        for item in items.values():
+            if item.get('estado_publicacion', 'publicada') == 'publicada':
+                collection = 'bestiario' if group == 'criaturas' else item['coleccion']
+                counts[collection] = counts.get(collection, 0) + 1
+    return ''.join(f'<a class="collection" href="{url(collection_path(d))}"><span class="eyebrow">{i:02}</span><h3>{e(label(d))}</h3><p>{e(d["descripcion"])}<br><span class="collection-count">{str(counts[d["slug"]]) + (" obra" if counts[d["slug"]] == 1 else " obras") if counts.get(d["slug"]) else "Próximamente"}</span></p><span class="arrow" aria-hidden="true">{arrow()}</span></a>' for i,d in enumerate(cols,1))
 
 def textblocks(d, fields):
     return ''.join(f'<section><h2>{e(title)}</h2><p>{e(d[k])}</p></section>' for k,title in fields if d.get(k))
@@ -357,7 +371,7 @@ def work_detail(works):
             elif not inktober and work.get('categoria') not in (None, '', name):
                 context += f' · {work["categoria"]}'
             sequence = f'<span>Obra {number} de {total}</span>' if number else ''
-            description = work.get('detailText', work.get('descripcion', ''))
+            description = work.get('longDescription') or work.get('detailText') or work.get('descripcion', '')
             if description in {'Ilustración de Inktober 2026.', 'Ilustración de Caoz con Todo.'}:
                 description = ''
             description_html = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', e(description))

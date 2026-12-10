@@ -2,21 +2,24 @@
   "slug": "rafaela",
   "title": "Rafaela",
   "image": "images/artworks/caoz-con-todo/rafaela.webp",
-  "alt": "Ilustración de Rafaela, de Caoz con Todo.",
+  "alt": "Rafaela en una postura de avance, con un brazo extendido sosteniendo una llama roja y una capa sobre los hombros.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Ilustración de Caoz con Todo.",
+  "description": "Rafaela se inclina hacia delante y extiende un brazo con una llama roja en la mano. La dirección del cuerpo y la capa refuerzan el movimiento del retrato.",
   "published": true,
   "order": 0,
   "sourceFile": "Rafaela.jpg",
   "sourceDigest": "192705677f8338e4dbb5f3c44482f6550a0af96cdd0b43c30221470dcfaffa18",
   "character": "Rafaela",
-  "detailText": "Fan art dedicado a Rafaela, personaje de la serie de D&D *Caoz con Todo*.",
   "technique": "Ilustración digital",
   "enlaces": [
     {
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Rafaela se inclina hacia delante y extiende un brazo con una llama roja en la mano. La dirección del cuerpo y la capa refuerzan el movimiento del retrato.",
+  "shortDescription": "Rafaela se inclina hacia delante y extiende un brazo con una llama roja en la mano. La dirección del cuerpo y la capa refuerzan el movimiento del retrato.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }

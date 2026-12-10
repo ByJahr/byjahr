@@ -2,11 +2,11 @@
   "slug": "inktober-24",
   "title": "Inktober · 24",
   "image": "images/artworks/inktober-2026/inktober-24.webp",
-  "alt": "Ilustración 24 de Inktober 2026.",
+  "alt": "Una figura encapuchada trabaja junto a un horno encendido, con rostros de máscara colocados en sus estantes.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El artesano prometía un rostro nuevo a cualquiera que pudiera pagar su precio. Sin embargo, quienes se colocaban una de sus máscaras dejaban su cara original cocinándose para siempre dentro del horno.",
   "published": true,
   "order": 24,
   "sourceFile": "24.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 24,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El artesano prometía un rostro nuevo a cualquiera que pudiera pagar su precio. Sin embargo, quienes se colocaban una de sus máscaras dejaban su cara original cocinándose para siempre dentro del horno."
+  "longDescription": "El artesano prometía un rostro nuevo a cualquiera que pudiera pagar su precio. Sin embargo, quienes se colocaban una de sus máscaras dejaban su cara original cocinándose para siempre dentro del horno.",
+  "shortDescription": "El artesano prometía un rostro nuevo a cualquiera que pudiera pagar su precio. Sin embargo, quienes se colocaban una de sus máscaras dejaban su cara original cocinándose para siempre dentro del horno.",
+  "publicationDate": "2026-11-12"
 }

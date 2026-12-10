@@ -2,11 +2,11 @@
   "slug": "inktober-17",
   "title": "Inktober · 17",
   "image": "images/artworks/inktober-2026/inktober-17.webp",
-  "alt": "Ilustración 17 de Inktober 2026.",
+  "alt": "Una figura mecánica sentada sostiene una pieza roja junto a su caja torácica abierta.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El inventor pasó toda su vida intentando construir una máquina capaz de sentir. Cuando conectó el corazón rojo, el autómata abrió los ojos, se llevó una mano al pecho y preguntó por qué dolía.",
   "published": true,
   "order": 17,
   "sourceFile": "17.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 17,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El inventor pasó toda su vida intentando construir una máquina capaz de sentir. Cuando conectó el corazón rojo, el autómata abrió los ojos, se llevó una mano al pecho y preguntó por qué dolía."
+  "longDescription": "El inventor pasó toda su vida intentando construir una máquina capaz de sentir. Cuando conectó el corazón rojo, el autómata abrió los ojos, se llevó una mano al pecho y preguntó por qué dolía.",
+  "shortDescription": "El inventor pasó toda su vida intentando construir una máquina capaz de sentir. Cuando conectó el corazón rojo, el autómata abrió los ojos, se llevó una mano al pecho y preguntó por qué dolía.",
+  "publicationDate": "2026-11-12"
 }

@@ -2,11 +2,11 @@
   "slug": "inktober-30",
   "title": "Inktober · 30",
   "image": "images/artworks/inktober-2026/inktober-30.webp",
-  "alt": "Ilustración 30 de Inktober 2026.",
+  "alt": "Una pequeña espada con empuñadura roja sale del papel de una galleta de la fortuna abierta.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "La fortuna decía únicamente: «Toma la espada». El viajero se rio de la diminuta hoja atada al papel, hasta que la levantó y el arma creció para adaptarse a su mano.",
   "published": true,
   "order": 30,
   "sourceFile": "30.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 30,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "La fortuna decía únicamente: «Toma la espada». El viajero se rio de la diminuta hoja atada al papel, hasta que la levantó y el arma creció para adaptarse a su mano."
+  "longDescription": "La fortuna decía únicamente: «Toma la espada». El viajero se rio de la diminuta hoja atada al papel, hasta que la levantó y el arma creció para adaptarse a su mano.",
+  "shortDescription": "La fortuna decía únicamente: «Toma la espada». El viajero se rio de la diminuta hoja atada al papel, hasta que la levantó y el arma creció para adaptarse a su mano.",
+  "publicationDate": "2026-11-12"
 }

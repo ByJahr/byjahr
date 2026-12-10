@@ -2,13 +2,15 @@
   "slug": "fa-jinx-practica",
   "title": "Jinx · Práctica de dibujo",
   "collection": "fanart",
-  "category": "fanart",
+  "category": "Estudio",
   "image": "images/artworks/nuevas/fa-jinx-practica.webp",
   "description": "Práctica de dibujo de Jinx, centrada en el retrato y la expresión.",
-  "detailText": "Práctica de dibujo de Jinx, centrada en el retrato y la expresión.",
   "alt": "Retrato de Jinx en negro y gris con ojos rojos.",
   "year": 2026,
   "published": true,
   "order": 101,
-  "technique": "Ilustración digital"
+  "technique": "Ilustración digital",
+  "longDescription": "Práctica de dibujo de Jinx, centrada en el retrato y la expresión.",
+  "shortDescription": "Práctica de dibujo de Jinx, centrada en el retrato y la expresión.",
+  "publicationDate": "2026-12-10"
 }

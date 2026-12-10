@@ -2,11 +2,11 @@
   "slug": "inktober-27",
   "title": "Inktober · 27",
   "image": "images/artworks/inktober-2026/inktober-27.webp",
-  "alt": "Ilustración 27 de Inktober 2026.",
+  "alt": "Un joven arrodillado acerca una rosa roja a un cofre abierto lleno de dientes.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El grupo le rogó que abandonara el dado rojo, pero el aventurero juró que podría tomarlo rápidamente. El mímico ni siquiera necesitó cerrar la boca: había aprendido que la codicia hacía que sus presas entraran por voluntad propia.",
   "published": true,
   "order": 27,
   "sourceFile": "27.jpg",
@@ -15,5 +15,7 @@
   "sequenceNumber": 27,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El grupo le rogó que abandonara el dado rojo, pero el aventurero juró que podría tomarlo rápidamente. El mímico ni siquiera necesitó cerrar la boca: había aprendido que la codicia hacía que sus presas entraran por voluntad propia."
+  "longDescription": "El grupo le rogó que abandonara el dado rojo, pero el aventurero juró que podría tomarlo rápidamente. El mímico ni siquiera necesitó cerrar la boca: había aprendido que la codicia hacía que sus presas entraran por voluntad propia.",
+  "shortDescription": "El grupo le rogó que abandonara el dado rojo, pero el aventurero juró que podría tomarlo rápidamente. El mímico ni siquiera necesitó cerrar la boca: había aprendido que la codicia hacía que sus presas entraran por voluntad propia.",
+  "publicationDate": "2026-11-12"
 }

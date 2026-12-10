@@ -2,11 +2,11 @@
   "slug": "inktober-19",
   "title": "Inktober · 19",
   "image": "images/artworks/inktober-2026/inktober-19.webp",
-  "alt": "Ilustración 19 de Inktober 2026.",
+  "alt": "Un joven con un libro abierto observa un ave blanca dentro de un círculo de invocación rojo.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "La hechicera siguió cada instrucción esperando invocar a un demonio, pero dentro del círculo apareció un pato. Cuando el animal pronunció su nombre y cerró el grimorio, comprendió que la invocación quizá no estaba equivocada.",
   "published": true,
   "order": 19,
   "sourceFile": "19.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 19,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "La hechicera siguió cada instrucción esperando invocar a un demonio, pero dentro del círculo apareció un pato. Cuando el animal pronunció su nombre y cerró el grimorio, comprendió que la invocación quizá no estaba equivocada."
+  "longDescription": "La hechicera siguió cada instrucción esperando invocar a un demonio, pero dentro del círculo apareció un pato. Cuando el animal pronunció su nombre y cerró el grimorio, comprendió que la invocación quizá no estaba equivocada.",
+  "shortDescription": "La hechicera siguió cada instrucción esperando invocar a un demonio, pero dentro del círculo apareció un pato. Cuando el animal pronunció su nombre y cerró el grimorio, comprendió que la invocación quizá no estaba equivocada.",
+  "publicationDate": "2026-11-12"
 }

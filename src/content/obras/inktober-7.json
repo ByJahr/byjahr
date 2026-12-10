@@ -2,11 +2,11 @@
   "slug": "inktober-7",
   "title": "Inktober · 07",
   "image": "images/artworks/inktober-2026/inktober-7.webp",
-  "alt": "Ilustración 7 de Inktober 2026.",
+  "alt": "Una torre emite haces de luz roja mientras una ciudad arde al fondo.",
   "collection": "inktober-2026",
   "category": "inktober",
   "year": 2026,
-  "description": "Ilustración de Inktober 2026.",
+  "description": "El guardián encendió la señal para advertir que el enemigo se acercaba. Cuando la luz roja cruzó el cielo, descubrió que la ciudad ya ardía detrás de él.",
   "published": true,
   "order": 7,
   "sourceFile": "7.JPG",
@@ -15,5 +15,7 @@
   "sequenceNumber": 7,
   "sequenceTotal": 31,
   "technique": "Ilustración digital",
-  "detailText": "El guardián encendió la señal para advertir que el enemigo se acercaba. Cuando la luz roja cruzó el cielo, descubrió que la ciudad ya ardía detrás de él."
+  "longDescription": "El guardián encendió la señal para advertir que el enemigo se acercaba. Cuando la luz roja cruzó el cielo, descubrió que la ciudad ya ardía detrás de él.",
+  "shortDescription": "El guardián encendió la señal para advertir que el enemigo se acercaba. Cuando la luz roja cruzó el cielo, descubrió que la ciudad ya ardía detrás de él.",
+  "publicationDate": "2026-11-12"
 }

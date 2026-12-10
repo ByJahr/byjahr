@@ -2,21 +2,24 @@
   "slug": "fender",
   "title": "Fender",
   "image": "images/artworks/caoz-con-todo/fender.webp",
-  "alt": "Ilustración de Fender, de Caoz con Todo.",
+  "alt": "Fender de pie tocando un instrumento de cuerda, con un gorro de puntas rojas y una sonrisa.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Ilustración de Caoz con Todo.",
+  "description": "Fender sostiene un instrumento de cuerda entre las manos. La figura de cuerpo entero, el gesto sonriente y el gorro de puntas rojas construyen un retrato de actitud desenfadada.",
   "published": true,
   "order": 0,
   "sourceFile": "Fender.jpg",
   "sourceDigest": "9639641f36f1c649021fa98531e39e3effeb39b286bce52b99bf181ecbf702a9",
   "character": "Fender",
-  "detailText": "Fan art dedicado a Fender, personaje de la serie de D&D *Caoz con Todo*.",
   "technique": "Ilustración digital",
   "enlaces": [
     {
       "titulo": "Ver Caoz con Todo en YouTube",
       "url": "https://www.youtube.com/@CaozConTodo"
     }
-  ]
+  ],
+  "longDescription": "Fender sostiene un instrumento de cuerda entre las manos. La figura de cuerpo entero, el gesto sonriente y el gorro de puntas rojas construyen un retrato de actitud desenfadada.",
+  "shortDescription": "Fender sostiene un instrumento de cuerda entre las manos. La figura de cuerpo entero, el gesto sonriente y el gorro de puntas rojas construyen un retrato de actitud desenfadada.",
+  "year": 2026,
+  "publicationDate": "2026-11-12"
 }
