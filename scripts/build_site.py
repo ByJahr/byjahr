@@ -159,6 +159,9 @@ def validate():
                         if type(value) is not int or value < 0: fail(f'{key} debe ser un entero no negativo')
                     elif key == 'etiquetas':
                         if not isinstance(value,list) or not all(isinstance(x,str) for x in value): fail('etiquetas debe ser una lista de textos')
+                    elif key == 'galeria':
+                        if not isinstance(value,list) or not all(isinstance(item,dict) and asset(item.get('imagen')) and item.get('alt') and item.get('titulo') for item in value):
+                            fail('galería inválida: usa imagen existente, alt y titulo')
                     elif key in ('enlaces','variantes'):
                         if not isinstance(value,list):
                             fail(f'{key} debe ser una lista')
@@ -372,6 +375,11 @@ def work_detail(works):
                 neighbor_title = f'Inktober {neighbor["sequenceNumber"]}' if inktober and neighbor.get('sequenceNumber') else work_title(neighbor)
                 return (f'<a href="{url(entrypath(neighbor))}" rel="{relation}">'
                         f'<span>{caption}: {e(neighbor_title)}</span>{arrow(direction)}</a>')
+            gallery_images = ''.join(
+                f'<figure>{img(item)}<figcaption><a href="{url(item["imagen"])}" target="_blank" rel="noopener noreferrer">{e(item["titulo"])} · Ver a tamaño completo</a></figcaption></figure>'
+                for item in work.get('galeria', [])
+            )
+            work_gallery = f'<section class="work-gallery" aria-label="Imágenes de la obra">{gallery_images}</section>' if gallery_images else ''
             count = len(members)
             index_text = f'Ver las {count} obras' if count > 1 else 'Ver colección'
             body = f"""
@@ -394,6 +402,7 @@ def work_detail(works):
       </figcaption>
     </figure>
   </div>
+  {work_gallery}
   <section class="work-series">
     <h2>Dentro de la serie</h2><p>{e(name)}</p>
     <nav class="work-neighbors" aria-label="Navegación de la colección">
@@ -618,6 +627,11 @@ def build():
                     titulo=detail_data['titulo'], imagen=(folder / name).as_posix(), ancho=width, alto=height,
                     variantes=[dict(imagen=(folder / name).as_posix(), ancho=w) for name,w,_ in copies],
                 ))
+        for number, gallery_image in enumerate(item.get('galeria', []), 1):
+            copies = export_art(read_art(PUBLIC / gallery_image['imagen']), OUT / folder, f'{stem}-galeria-{number}')
+            name, width, height = copies[-1]
+            gallery_image.update(imagen=(folder / name).as_posix(), ancho=width, alto=height,
+                                 variantes=[dict(imagen=(folder / name).as_posix(), ancho=w) for name,w,_ in copies])
         variants = export_art(art, OUT / folder, stem)
         filename, item['ancho'], item['alto'] = variants[-1]
         item['imagen'] = (folder / filename).as_posix()
