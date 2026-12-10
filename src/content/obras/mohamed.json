@@ -5,7 +5,7 @@
   "alt": "Mohamed de cuerpo entero con túnica, sombrero puntiagudo, barba larga y un pequeño elemento rojo en la mano levantada.",
   "collection": "caoz-con-todo",
   "category": "personaje",
-  "description": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
+  "description": "Mohamed es un mago decidido a liberar al mundo del dominio de Tal. Su inteligencia, sus conocimientos y su disposición a utilizar la magia de maneras peligrosas lo convierten en una pieza indispensable, pero también impredecible. Es un personaje que actúa con urgencia, como si comprendiera que detrás del Domo hay secretos que los demás todavía no alcanzan a ver.",
   "published": true,
   "order": 0,
   "sourceFile": "Mohamed.png",
@@ -18,8 +18,8 @@
       "url": "https://www.youtube.com/@CaozConTodo"
     }
   ],
-  "longDescription": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
-  "shortDescription": "Mohamed avanza envuelto en una túnica, con sombrero puntiagudo y una barba larga que cubre el pecho. El pequeño elemento rojo que sostiene destaca entre los pliegues y el achurado.",
+  "longDescription": "Mohamed es un mago decidido a liberar al mundo del dominio de Tal. Su inteligencia, sus conocimientos y su disposición a utilizar la magia de maneras peligrosas lo convierten en una pieza indispensable, pero también impredecible. Es un personaje que actúa con urgencia, como si comprendiera que detrás del Domo hay secretos que los demás todavía no alcanzan a ver.",
+  "shortDescription": "Mohamed es un mago decidido a liberar al mundo del dominio de Tal. Su inteligencia, sus conocimientos y su disposición a utilizar la magia de maneras peligrosas lo convierten en una pieza indispensable, pero también impredecible. Es un personaje que actúa con urgencia, como si comprendiera que detrás del Domo hay secretos que los demás todavía no alcanzan a ver.",
   "year": 2026,
   "publicationDate": "2026-11-12"
 }
